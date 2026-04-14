@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAFA Fashion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Arabic+Modern+Manuscript&display=swap');
+        body { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-[#faf9f6] text-[#1a1a1a]">
+
+    <nav class="flex justify-between items-center p-6 border-b border-gray-200 bg-white sticky top-0 z-50">
+        <div class="text-2xl font-bold tracking-widest">RAFA</div>
+        <div class="hidden md:flex gap-8 text-sm uppercase tracking-wider">
+            <a href="#" class="hover:text-gold-600">Home</a>
+            <a href="#" class="hover:text-gold-600">Collections</a>
+            <a href="#" class="hover:text-gold-600">About</a>
+        </div>
+        <div class="flex gap-4">
+            <span>🔍</span>
+            <span>🛒</span>
+        </div>
+    </nav>
+
+    <section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070" alt="Fashion Hero" class="absolute inset-0 w-full h-full object-cover brightness-75">
+        <div class="relative text-center text-white p-8">
+            <span class="uppercase tracking-[0.3em] text-sm mb-4 block">AI-Powered Styling</span>
+            <h1 class="text-5xl md:text-7xl font-light mb-6">Design Your Own Look</h1>
+            <p class="max-w-xl mx-auto text-lg mb-8 opacity-90">اكتشفي استايلك الخاص بمساعدة الذكاء الاصطناعي وتنسيقاتنا العصرية.</p>
+            <button class="border border-white px-10 py-3 hover:bg-white hover:text-black transition uppercase text-sm tracking-widest">ابدئي الآن</button>
+        </div>
+    </section>
+
+    <section class="p-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="group cursor-pointer">
+            <div class="overflow-hidden h-[400px]">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1920" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            </div>
+            <h3 class="mt-4 text-xl font-light italic">Summer Collection</h3>
+        </div>
+        <div class="group cursor-pointer">
+            <div class="overflow-hidden h-[400px]">
+                <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?q=80&w=1920" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            </div>
+            <h3 class="mt-4 text-xl font-light italic">Luxury Silk</h3>
+        </div>
+        <div class="group cursor-pointer">
+            <div class="overflow-hidden h-[400px]">
+                <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?q=80&w=1920" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+            </div>
+            <h3 class="mt-4 text-xl font-light italic">Modern Classic</h3>
+        </div>
+    </section>
+
+</body>
+</html>
